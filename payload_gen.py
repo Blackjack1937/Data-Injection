@@ -153,7 +153,7 @@ def generate_payload(cfg: GenConfig) -> Path:
 
 
 def main() -> int:
-    print("\n=== Payload Generator (FT sandbox testing) ===\n")
+    print("\n==============================\ Payload Generator (FT sandbox testing) ==============================\n")
 
     out_type_key = _read_choice(
         "Choose output type",
@@ -179,11 +179,10 @@ def main() -> int:
     print(f" - Size: {size_bytes} bytes ({_format_bytes(size_bytes)})")
     print("\nCopy helpers:")
     if sys.platform == "darwin":
-        print(f" - Copy to clipboard (macOS): pbcopy < '{out_path}'")
+        print(f" - Copy to clipboard (macOS): pbcopy < '{out_path}'") # must think of a better way to do this 
     else:
         print(f" error ")
     print(f" - Open in VS Code: code '{out_path}'")
-    print("\nTip: start with 1–5MB, then 10–20MB; 50MB paste may freeze the browser.\n")
 
     return 0
 
