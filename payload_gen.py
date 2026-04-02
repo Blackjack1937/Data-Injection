@@ -1,6 +1,4 @@
 #!/usr/bin/env python3
-
-
 from __future__ import annotations
 
 import os
@@ -153,7 +151,7 @@ def generate_payload(cfg: GenConfig) -> Path:
 
 
 def main() -> int:
-    print("\n==============================\ Payload Generator (FT sandbox testing) ==============================\n")
+    print("\n==============================\ Payload Generator ==============================\n")
 
     out_type_key = _read_choice(
         "Choose output type",

